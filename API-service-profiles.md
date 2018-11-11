@@ -21,4 +21,4 @@ There are two options how you can specify profile:
     - When window shows add via 'plus' button another configuration
     - In **'Add New Configuration'** choose 'Spring Boot'
     - Set **'Main class'** to api.AnnouncementProcessorApiApplication
-    - Add parameter in **'Ovveride parameters'** to **name: spring.active.profiles** and **value: prod** (or dev)
+    - Add parameter in **'Ovveride parameters'** to **name: spring.profiles.active** and **value: prod** (or dev)
