@@ -11,7 +11,7 @@ It uses real database located on private server.
 ## Usage
 Dev profile is set by default. 
 
-When you need to run service in prod profile you need to add application-prod.properties to resources directory and specify launching parameters.
+When you need to run service in prod profile you need to **add application-prod.properties to resources directory** and **specify launching parameters**.
 
 There are two options how you can specify profile:
 1. java -jar -Dspring.profiles.active=production demo-0.0.1-SNAPSHOT.jar
